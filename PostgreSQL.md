@@ -25,6 +25,7 @@ The PostgreSQL dialect uses psycopg2 as the default DBAPI. pg8000 is also availa
 
     engine = create_engine('postgresql+pg8000://scott:tiger@localhost/mydatabase')
 
-##More Information
+##More Information/Bibliography
 http://docs.sqlalchemy.org/en/latest/dialects/postgresql.html#dialect-postgresql
+http://docs.sqlalchemy.org/en/latest/core/engines.html#database-urls
 
