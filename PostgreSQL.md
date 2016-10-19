@@ -132,4 +132,5 @@ The PostgreSQL dialect uses psycopg2 as the default DBAPI. pg8000 is also availa
 ##More Information/Bibliography
 http://docs.sqlalchemy.org/en/latest/dialects/postgresql.html#dialect-postgresql
 http://docs.sqlalchemy.org/en/latest/core/engines.html#database-urls
+https://help.ubuntu.com/community/PostgreSQL
 
