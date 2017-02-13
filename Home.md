@@ -19,3 +19,5 @@ The Hawkes process is a type of point process similar to the Poisson process, ex
 -Francken, Dick A. ,"Postpurchase consumer evaluations, complaint actions and repurchase behavior",1983. Possible theory backing for the model.
 
 - https://arxiv.org/pdf/1507.02822v1.pdf
+
+-https://academic.oup.com/bioscience/article/54/7/661/223530/The-Interaction-of-Fire-Fuels-and-Climate-across (Relationship of Elevation and Forest Fires)
