@@ -15,3 +15,5 @@ In Feet ASL
 -http://www.fire.ca.gov/fire_prevention/fire_prevention_wildland_zones_development (Potential Features)
 
 -http://worldcomp-proceedings.com/proc/p2016/ICA3948.pdf
+
+-http://silvis.forest.wisc.edu/sites/default/files/uploads/pubs/Bar-Massada-etal-IJWF-2013.pdf
